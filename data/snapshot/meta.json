@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-11-27T13:59:38.095Z",
+ "builtAt": "2026-11-28T13:14:52.808Z",
  "endpoint": "https://opendata.nhsbsa.net/api/3/action/datastore_search_sql",
  "dataset": "english-prescribing-dataset-epd-with-snomed-code",
  "latest": "2026-09",
@@ -62,8 +62,8 @@
  "substancesInLatestMonth": 1637,
  "totals": {
   "items": 110562925,
-  "cost": 999891865.68294,
-  "quantity": 8778983306.460001,
+  "cost": 999891865.6829401,
+  "quantity": 8778983306.46,
   "practices": 9308,
   "prescriptions": 18395376
  },
@@ -80,5 +80,5 @@
   "icbs": 37,
   "trend": 24
  },
- "trendMs": 1415
+ "trendMs": 1370
 }
