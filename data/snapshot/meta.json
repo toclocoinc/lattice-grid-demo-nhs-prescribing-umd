@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-21T12:00:44.221Z",
+ "builtAt": "2026-12-22T11:47:13.602Z",
  "endpoint": "https://opendata.nhsbsa.net/api/3/action/datastore_search_sql",
  "dataset": "english-prescribing-dataset-epd-with-snomed-code",
  "latest": "2026-10",
@@ -80,5 +80,5 @@
   "icbs": 37,
   "trend": 24
  },
- "trendMs": 3217
+ "trendMs": 1461
 }
